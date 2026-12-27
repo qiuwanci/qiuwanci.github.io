@@ -1,0 +1,17 @@
+{
+  "name": "经纬 · 学习工作台",
+  "short_name": "经纬",
+  "description": "经纬学习工作台：把目标织成一张能执行的网。AI 规划、专注计时、知识库、答题与内置助手。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F7FB",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%23818CF8'/><stop offset='52%' stop-color='%236366F1'/><stop offset='100%' stop-color='%238B5CF6'/></linearGradient></defs><rect width='44' height='44' rx='13' fill='url(%23g)'/><g fill='none' stroke='%23FFFFFF' stroke-opacity='0.58' stroke-width='2.1' stroke-linecap='round'><path d='M22 8 C 16.5 14.5, 16.5 29.5, 22 36'/><path d='M8 22 C 14.5 16.5, 29.5 16.5, 36 22'/></g><circle cx='22' cy='22' r='4' fill='%23FFFFFF'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
